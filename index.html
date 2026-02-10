@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Soul Not Found</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- STAGE 1: Initial 404 -->
+        <div id="stage-1" class="stage active">
+            <div class="error-content">
+                <h1 class="error-code">404 — Soul Not Found</h1>
+                <p class="error-subtext">We searched everywhere… still missing something important.</p>
+                <p class="error-supporting">A certain Jesutofunmi holds the key to this mystery.</p>
+                <button class="btn primary" id="search-btn">
+                    Search Again
+                </button>
+                <p class="btn-caption">
+                    This may take a moment<span class="cursor-blink">_</span>
+                </p>
+            </div>
+        </div>
+
+        <!-- STAGE 2: Missing Poster -->
+        <div id="stage-2" class="stage">
+            <div class="poster-card">
+                <h2 class="poster-title">MISSING: My Heart</h2>
+                <div class="poster-image">
+                    <img src="meme-placeholder.jpeg" alt="Jesutofunmi" id="meme-image">
+                    <div class="image-placeholder">
+                        <p>📸</p>
+                        <p class="placeholder-text">Loading...</p>
+                    </div>
+                </div>
+                <p class="poster-description">
+                    Last seen whenever Jesutofunmi smiled. Akinloluwa's heart has been missing ever since that first glance.
+                </p>
+                <button class="btn secondary pulse" id="investigate-btn">
+                    Investigate Lead #1
+                </button>
+            </div>
+        </div>
+
+        <!-- STAGE 3: Memory Log -->
+        <div id="stage-3" class="stage">
+            <div class="poster-card shifted">
+                <h2 class="poster-title">MISSING: My Heart</h2>
+                <div class="poster-image">
+                    <img src="meme-placeholder_1.jpeg" alt="Jesutofunmi" id="meme-image-2">
+                    <div class="image-placeholder">
+                        <p>📸</p>
+                    </div>
+                </div>
+                <p class="poster-description">
+                    Last seen whenever Jesutofunmi smiled. Akinloluwa's heart has been missing ever since that first glance.
+                </p>
+            </div>
+            
+            <div class="log-panel">
+                <div class="log-header">System Log</div>
+                <div class="log-content" id="log-content">
+                    <div class="log-line" data-delay="0">Scanning Akinloluwa's heart database…</div>
+                    <div class="log-line" data-delay="1000">Searching for: Jesutofunmi… <span class="success">found ✔</span></div>
+                    <div class="log-line" data-delay="2000">Shared laughter detected <span class="success">✔</span></div>
+                    <div class="log-line" data-delay="3000">Deep connection confirmed <span class="success">✔</span></div>
+                    <div class="log-line emphasized" data-delay="4000">Perfect match identified: Jesutofunmi.</div>
+                </div>
+                <button class="btn secondary" id="match-btn" style="display: none;">
+                    Open Match Details
+                </button>
+            </div>
+        </div>
+
+        <!-- STAGE 4: Personal Hints -->
+        <div id="stage-4" class="stage">
+            <div class="hints-card">
+                <h2 class="hints-title">Match Profile</h2>
+                <div class="hints-list">
+                    <div class="hint-item">
+                        <span class="hint-icon">💫</span>
+                        <p>Her smile lights up every room she enters. Jesutofunmi's laugh is my favorite sound in the world.</p>
+                    </div>
+                    <div class="hint-item">
+                        <span class="hint-icon">🏠</span>
+                        <p>With her, even silence feels like home. Jesutofunmi is my peace in this chaotic world.</p>
+                    </div>
+                    <div class="hint-item">
+                        <span class="hint-icon">💭</span>
+                        <p>She knows Akinloluwa's heart before words are spoken. That's how deep this connection runs.</p>
+                    </div>
+                </div>
+                <button class="btn primary" id="confirm-btn">
+                    Confirm Identity
+                </button>
+            </div>
+        </div>
+
+        <!-- STAGE 5: Final Reveal -->
+        <div id="stage-5" class="stage">
+            <div class="reveal-content">
+                <h1 class="reveal-found">Found.</h1>
+                <p class="reveal-message">
+                    Jesutofunmi, my heart was never lost.<br>
+                    It's been yours from the very beginning.
+                </p>
+                <p class="reveal-question">
+                    Will you be my Valentine?<br>
+                    <span style="font-size: 0.7em; color: #888;">— Akinloluwa</span>
+                </p>
+                <div class="reveal-buttons">
+                    <button class="btn primary answer-btn" id="yes-btn">Yes</button>
+                    <button class="btn primary answer-btn" id="absolutely-btn">Absolutely</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Final Success Message -->
+        <div id="stage-6" class="stage">
+            <div class="success-content">
+                <h1 class="success-message">Best decision ever 💖</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
